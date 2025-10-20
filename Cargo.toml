@@ -1,0 +1,9 @@
+[package]
+name = "hw-m"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "signal"] }
+tokio-stream = "0.1"
+alloy = { version = "*", features = ["full"] }
